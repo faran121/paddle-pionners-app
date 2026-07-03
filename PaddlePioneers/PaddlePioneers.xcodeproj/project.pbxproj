@@ -1,0 +1,658 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		96CC576B2BF3CAAD00F43F8E /* PaddlePioneersApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96CC576A2BF3CAAD00F43F8E /* PaddlePioneersApp.swift */; };
+		96CC576D2BF3CAAD00F43F8E /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96CC576C2BF3CAAD00F43F8E /* ContentView.swift */; };
+		96CC576F2BF3CAAF00F43F8E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 96CC576E2BF3CAAF00F43F8E /* Assets.xcassets */; };
+		96CC57722BF3CAAF00F43F8E /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 96CC57712BF3CAAF00F43F8E /* Preview Assets.xcassets */; };
+		96CC57742BF3CAAF00F43F8E /* Persistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96CC57732BF3CAAF00F43F8E /* Persistence.swift */; };
+		96CC57772BF3CAAF00F43F8E /* PaddlePioneers.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 96CC57752BF3CAAF00F43F8E /* PaddlePioneers.xcdatamodeld */; };
+		96CC57812BF3CAAF00F43F8E /* PaddlePioneersTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96CC57802BF3CAAF00F43F8E /* PaddlePioneersTests.swift */; };
+		96CC578B2BF3CAAF00F43F8E /* PaddlePioneersUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96CC578A2BF3CAAF00F43F8E /* PaddlePioneersUITests.swift */; };
+		96CC578D2BF3CAAF00F43F8E /* PaddlePioneersUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96CC578C2BF3CAAF00F43F8E /* PaddlePioneersUITestsLaunchTests.swift */; };
+		96CC579E2BF3CAD200F43F8E /* WatercraftEquipment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96CC579D2BF3CAD200F43F8E /* WatercraftEquipment.swift */; };
+		96CC57A02BF3CADF00F43F8E /* WatercraftViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96CC579F2BF3CADF00F43F8E /* WatercraftViewModel.swift */; };
+		96CC57A22BF3CB0B00F43F8E /* EquipmentCreationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96CC57A12BF3CB0B00F43F8E /* EquipmentCreationView.swift */; };
+		96CC57A42BF3CB2800F43F8E /* EquipmentDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96CC57A32BF3CB2800F43F8E /* EquipmentDetailView.swift */; };
+		96CC57A62BF3CB3C00F43F8E /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96CC57A52BF3CB3C00F43F8E /* DashboardView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		96CC577D2BF3CAAF00F43F8E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 96CC575F2BF3CAAD00F43F8E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 96CC57662BF3CAAD00F43F8E;
+			remoteInfo = PaddlePioneers;
+		};
+		96CC57872BF3CAAF00F43F8E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 96CC575F2BF3CAAD00F43F8E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 96CC57662BF3CAAD00F43F8E;
+			remoteInfo = PaddlePioneers;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		96CC57672BF3CAAD00F43F8E /* PaddlePioneers.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PaddlePioneers.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		96CC576A2BF3CAAD00F43F8E /* PaddlePioneersApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaddlePioneersApp.swift; sourceTree = "<group>"; };
+		96CC576C2BF3CAAD00F43F8E /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		96CC576E2BF3CAAF00F43F8E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		96CC57712BF3CAAF00F43F8E /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		96CC57732BF3CAAF00F43F8E /* Persistence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Persistence.swift; sourceTree = "<group>"; };
+		96CC57762BF3CAAF00F43F8E /* PaddlePioneers.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = PaddlePioneers.xcdatamodel; sourceTree = "<group>"; };
+		96CC577C2BF3CAAF00F43F8E /* PaddlePioneersTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PaddlePioneersTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		96CC57802BF3CAAF00F43F8E /* PaddlePioneersTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaddlePioneersTests.swift; sourceTree = "<group>"; };
+		96CC57862BF3CAAF00F43F8E /* PaddlePioneersUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PaddlePioneersUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		96CC578A2BF3CAAF00F43F8E /* PaddlePioneersUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaddlePioneersUITests.swift; sourceTree = "<group>"; };
+		96CC578C2BF3CAAF00F43F8E /* PaddlePioneersUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaddlePioneersUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		96CC579D2BF3CAD200F43F8E /* WatercraftEquipment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatercraftEquipment.swift; sourceTree = "<group>"; };
+		96CC579F2BF3CADF00F43F8E /* WatercraftViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatercraftViewModel.swift; sourceTree = "<group>"; };
+		96CC57A12BF3CB0B00F43F8E /* EquipmentCreationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EquipmentCreationView.swift; sourceTree = "<group>"; };
+		96CC57A32BF3CB2800F43F8E /* EquipmentDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EquipmentDetailView.swift; sourceTree = "<group>"; };
+		96CC57A52BF3CB3C00F43F8E /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		96CC57642BF3CAAD00F43F8E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		96CC57792BF3CAAF00F43F8E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		96CC57832BF3CAAF00F43F8E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		96CC575E2BF3CAAD00F43F8E = {
+			isa = PBXGroup;
+			children = (
+				96CC57692BF3CAAD00F43F8E /* PaddlePioneers */,
+				96CC577F2BF3CAAF00F43F8E /* PaddlePioneersTests */,
+				96CC57892BF3CAAF00F43F8E /* PaddlePioneersUITests */,
+				96CC57682BF3CAAD00F43F8E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		96CC57682BF3CAAD00F43F8E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				96CC57672BF3CAAD00F43F8E /* PaddlePioneers.app */,
+				96CC577C2BF3CAAF00F43F8E /* PaddlePioneersTests.xctest */,
+				96CC57862BF3CAAF00F43F8E /* PaddlePioneersUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		96CC57692BF3CAAD00F43F8E /* PaddlePioneers */ = {
+			isa = PBXGroup;
+			children = (
+				96CC579C2BF3CAC700F43F8E /* Model */,
+				96CC579B2BF3CAC300F43F8E /* View */,
+				96CC579A2BF3CABE00F43F8E /* ViewModel */,
+				96CC576A2BF3CAAD00F43F8E /* PaddlePioneersApp.swift */,
+				96CC576C2BF3CAAD00F43F8E /* ContentView.swift */,
+				96CC576E2BF3CAAF00F43F8E /* Assets.xcassets */,
+				96CC57732BF3CAAF00F43F8E /* Persistence.swift */,
+				96CC57752BF3CAAF00F43F8E /* PaddlePioneers.xcdatamodeld */,
+				96CC57702BF3CAAF00F43F8E /* Preview Content */,
+			);
+			path = PaddlePioneers;
+			sourceTree = "<group>";
+		};
+		96CC57702BF3CAAF00F43F8E /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				96CC57712BF3CAAF00F43F8E /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		96CC577F2BF3CAAF00F43F8E /* PaddlePioneersTests */ = {
+			isa = PBXGroup;
+			children = (
+				96CC57802BF3CAAF00F43F8E /* PaddlePioneersTests.swift */,
+			);
+			path = PaddlePioneersTests;
+			sourceTree = "<group>";
+		};
+		96CC57892BF3CAAF00F43F8E /* PaddlePioneersUITests */ = {
+			isa = PBXGroup;
+			children = (
+				96CC578A2BF3CAAF00F43F8E /* PaddlePioneersUITests.swift */,
+				96CC578C2BF3CAAF00F43F8E /* PaddlePioneersUITestsLaunchTests.swift */,
+			);
+			path = PaddlePioneersUITests;
+			sourceTree = "<group>";
+		};
+		96CC579A2BF3CABE00F43F8E /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				96CC579F2BF3CADF00F43F8E /* WatercraftViewModel.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		96CC579B2BF3CAC300F43F8E /* View */ = {
+			isa = PBXGroup;
+			children = (
+				96CC57A12BF3CB0B00F43F8E /* EquipmentCreationView.swift */,
+				96CC57A32BF3CB2800F43F8E /* EquipmentDetailView.swift */,
+				96CC57A52BF3CB3C00F43F8E /* DashboardView.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		96CC579C2BF3CAC700F43F8E /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				96CC579D2BF3CAD200F43F8E /* WatercraftEquipment.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		96CC57662BF3CAAD00F43F8E /* PaddlePioneers */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 96CC57902BF3CAAF00F43F8E /* Build configuration list for PBXNativeTarget "PaddlePioneers" */;
+			buildPhases = (
+				96CC57632BF3CAAD00F43F8E /* Sources */,
+				96CC57642BF3CAAD00F43F8E /* Frameworks */,
+				96CC57652BF3CAAD00F43F8E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PaddlePioneers;
+			productName = PaddlePioneers;
+			productReference = 96CC57672BF3CAAD00F43F8E /* PaddlePioneers.app */;
+			productType = "com.apple.product-type.application";
+		};
+		96CC577B2BF3CAAF00F43F8E /* PaddlePioneersTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 96CC57932BF3CAAF00F43F8E /* Build configuration list for PBXNativeTarget "PaddlePioneersTests" */;
+			buildPhases = (
+				96CC57782BF3CAAF00F43F8E /* Sources */,
+				96CC57792BF3CAAF00F43F8E /* Frameworks */,
+				96CC577A2BF3CAAF00F43F8E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				96CC577E2BF3CAAF00F43F8E /* PBXTargetDependency */,
+			);
+			name = PaddlePioneersTests;
+			productName = PaddlePioneersTests;
+			productReference = 96CC577C2BF3CAAF00F43F8E /* PaddlePioneersTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		96CC57852BF3CAAF00F43F8E /* PaddlePioneersUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 96CC57962BF3CAAF00F43F8E /* Build configuration list for PBXNativeTarget "PaddlePioneersUITests" */;
+			buildPhases = (
+				96CC57822BF3CAAF00F43F8E /* Sources */,
+				96CC57832BF3CAAF00F43F8E /* Frameworks */,
+				96CC57842BF3CAAF00F43F8E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				96CC57882BF3CAAF00F43F8E /* PBXTargetDependency */,
+			);
+			name = PaddlePioneersUITests;
+			productName = PaddlePioneersUITests;
+			productReference = 96CC57862BF3CAAF00F43F8E /* PaddlePioneersUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		96CC575F2BF3CAAD00F43F8E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					96CC57662BF3CAAD00F43F8E = {
+						CreatedOnToolsVersion = 15.4;
+					};
+					96CC577B2BF3CAAF00F43F8E = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = 96CC57662BF3CAAD00F43F8E;
+					};
+					96CC57852BF3CAAF00F43F8E = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = 96CC57662BF3CAAD00F43F8E;
+					};
+				};
+			};
+			buildConfigurationList = 96CC57622BF3CAAD00F43F8E /* Build configuration list for PBXProject "PaddlePioneers" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 96CC575E2BF3CAAD00F43F8E;
+			productRefGroup = 96CC57682BF3CAAD00F43F8E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				96CC57662BF3CAAD00F43F8E /* PaddlePioneers */,
+				96CC577B2BF3CAAF00F43F8E /* PaddlePioneersTests */,
+				96CC57852BF3CAAF00F43F8E /* PaddlePioneersUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		96CC57652BF3CAAD00F43F8E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				96CC57722BF3CAAF00F43F8E /* Preview Assets.xcassets in Resources */,
+				96CC576F2BF3CAAF00F43F8E /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		96CC577A2BF3CAAF00F43F8E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		96CC57842BF3CAAF00F43F8E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		96CC57632BF3CAAD00F43F8E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				96CC57742BF3CAAF00F43F8E /* Persistence.swift in Sources */,
+				96CC57A22BF3CB0B00F43F8E /* EquipmentCreationView.swift in Sources */,
+				96CC57A42BF3CB2800F43F8E /* EquipmentDetailView.swift in Sources */,
+				96CC576D2BF3CAAD00F43F8E /* ContentView.swift in Sources */,
+				96CC57A62BF3CB3C00F43F8E /* DashboardView.swift in Sources */,
+				96CC579E2BF3CAD200F43F8E /* WatercraftEquipment.swift in Sources */,
+				96CC57A02BF3CADF00F43F8E /* WatercraftViewModel.swift in Sources */,
+				96CC57772BF3CAAF00F43F8E /* PaddlePioneers.xcdatamodeld in Sources */,
+				96CC576B2BF3CAAD00F43F8E /* PaddlePioneersApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		96CC57782BF3CAAF00F43F8E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				96CC57812BF3CAAF00F43F8E /* PaddlePioneersTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		96CC57822BF3CAAF00F43F8E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				96CC578B2BF3CAAF00F43F8E /* PaddlePioneersUITests.swift in Sources */,
+				96CC578D2BF3CAAF00F43F8E /* PaddlePioneersUITestsLaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		96CC577E2BF3CAAF00F43F8E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 96CC57662BF3CAAD00F43F8E /* PaddlePioneers */;
+			targetProxy = 96CC577D2BF3CAAF00F43F8E /* PBXContainerItemProxy */;
+		};
+		96CC57882BF3CAAF00F43F8E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 96CC57662BF3CAAD00F43F8E /* PaddlePioneers */;
+			targetProxy = 96CC57872BF3CAAF00F43F8E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		96CC578E2BF3CAAF00F43F8E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		96CC578F2BF3CAAF00F43F8E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		96CC57912BF3CAAF00F43F8E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"PaddlePioneers/Preview Content\"";
+				DEVELOPMENT_TEAM = J2TT6HQZJW;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com..PaddlePioneers;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		96CC57922BF3CAAF00F43F8E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"PaddlePioneers/Preview Content\"";
+				DEVELOPMENT_TEAM = J2TT6HQZJW;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com..PaddlePioneers;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		96CC57942BF3CAAF00F43F8E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J2TT6HQZJW;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com..PaddlePioneersTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PaddlePioneers.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PaddlePioneers";
+			};
+			name = Debug;
+		};
+		96CC57952BF3CAAF00F43F8E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J2TT6HQZJW;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com..PaddlePioneersTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PaddlePioneers.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PaddlePioneers";
+			};
+			name = Release;
+		};
+		96CC57972BF3CAAF00F43F8E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J2TT6HQZJW;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com..PaddlePioneersUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = PaddlePioneers;
+			};
+			name = Debug;
+		};
+		96CC57982BF3CAAF00F43F8E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J2TT6HQZJW;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com..PaddlePioneersUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = PaddlePioneers;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		96CC57622BF3CAAD00F43F8E /* Build configuration list for PBXProject "PaddlePioneers" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				96CC578E2BF3CAAF00F43F8E /* Debug */,
+				96CC578F2BF3CAAF00F43F8E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		96CC57902BF3CAAF00F43F8E /* Build configuration list for PBXNativeTarget "PaddlePioneers" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				96CC57912BF3CAAF00F43F8E /* Debug */,
+				96CC57922BF3CAAF00F43F8E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		96CC57932BF3CAAF00F43F8E /* Build configuration list for PBXNativeTarget "PaddlePioneersTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				96CC57942BF3CAAF00F43F8E /* Debug */,
+				96CC57952BF3CAAF00F43F8E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		96CC57962BF3CAAF00F43F8E /* Build configuration list for PBXNativeTarget "PaddlePioneersUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				96CC57972BF3CAAF00F43F8E /* Debug */,
+				96CC57982BF3CAAF00F43F8E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		96CC57752BF3CAAF00F43F8E /* PaddlePioneers.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				96CC57762BF3CAAF00F43F8E /* PaddlePioneers.xcdatamodel */,
+			);
+			currentVersion = 96CC57762BF3CAAF00F43F8E /* PaddlePioneers.xcdatamodel */;
+			path = PaddlePioneers.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = 96CC575F2BF3CAAD00F43F8E /* Project object */;
+}
